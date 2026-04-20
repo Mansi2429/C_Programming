@@ -1,0 +1,28 @@
+// Nestesd if-else
+
+ #include<stdio.h>
+ int main(){
+
+    int num1, num2, num3;
+    printf("Enter the values of num1, num2, num3\n");
+    scanf("%d %d %d",&num1 , &num2 , &num3);
+
+    if(num1>num2){
+        if(num1>num3)
+            printf("num1 is greater\n");
+        else
+            printf("num3 is greater\n");
+    }
+    // else {
+    //     if(num2>num3){
+    //         printf("num2 is greater\n");
+    //  }
+    //     else
+    //         printf("num3 is greater\n");
+    // }
+    else if(num2 > num3)
+        printf("num2 is greater\n");
+    else 
+        printf("num3 is greater\n");
+    return 0;
+}

@@ -1,0 +1,11 @@
+// &arr , &arr+1
+#include<stdio.h>
+int main() {
+    int arr[5] = {11, 22, 33, 44, 55};
+    printf("arr = %u\n", arr); //100  --> assumed base address 
+    printf("&arr = %u\n", &arr); //100  
+    printf("&arr+1 = %u\n", &arr+1); //120 (100 + 20) (int size 4 bytes * array size 5 = 20 bytes)
+
+    return 0;
+
+}
